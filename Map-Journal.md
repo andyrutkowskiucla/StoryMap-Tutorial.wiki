@@ -14,6 +14,9 @@ longitude and latitude
 
 a url to a picture or video
 
+Here is a spreadsheet that we will fill out together:
+https://docs.google.com/spreadsheets/d/1keICJRA-tToGO8S1cMgUbPS9OKxVNe8hie5Ji83q2zY/edit?usp=sharing
+
 Follow these steps to create your own:
 
 ## Think about your projects and research. Draw out a map and provide one point that really helps to orient your project.
