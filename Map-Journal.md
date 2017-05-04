@@ -2,7 +2,22 @@
 
 Follow these steps to create your own:
 
-## 1 Choose the Map Journal template:
+## Think about your projects and research. Draw out a map and provide one point that really helps to orient your project.
+
+Provide a 
+
+Name
+
+Description
+
+longitude and latitude
+
+a url to a picture or video
+
+
+
+
+1 Choose the Map Journal template:
 ![](https://github.com/andyrutkowskiucla/StoryMap-Tutorial/blob/master/images/choosestorymaptemplate.png)
 
 ## Work in groups or individually?
