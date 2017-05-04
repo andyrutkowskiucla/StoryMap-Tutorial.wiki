@@ -5,11 +5,11 @@ Follow these steps to create your own:
 ## 1 Choose the Map Journal template:
 ![](https://github.com/andyrutkowskiucla/StoryMap-Tutorial/blob/master/images/choosestorymaptemplate.png)
 
-## 2 A basemap
+## Work in groups or individually?
 
-## 3 An image
+## Creating a landing page that features a map. Customize it.
 
-## 4 A video
+## Create at least one section that features an image, a video, or website. Create a brief description/caption for your entry.
 
-## 5 A webpage
+## Conclude the journal with another map. This time find a historical map online that adds context to your project.
 
